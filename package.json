@@ -1,0 +1,24 @@
+{
+  "devDependencies": {
+    "@types/node": "^24.2.0",
+    "concurrently": "^9.2.0",
+    "nodemon": "^3.1.10"
+  },
+  "name": "sort",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.js",
+  "dependencies": {
+    "undici-types": "^7.10.0"
+  },
+  "scripts": {
+    "start-build-dev": "tsc -w",
+    "start-run-dev": "nodemon ./build/index.js",
+    "start-dev": "concurrently npm:start-*-dev",
+    "start-prod": "tsc && NODE_ENV=production node ./build/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}
